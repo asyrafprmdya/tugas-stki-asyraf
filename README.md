@@ -19,7 +19,7 @@ Repositori ini mendokumentasikan rangkaian implementasi, studi kasus, tugas mand
 | **Kelas** | Tekom STKI B |
 | **Mata Kuliah** | Sistem Temu Kembali Informasi (STKI) |
 | **Institusi** | Program Studi Teknik Komputer, Fakultas Teknik, Universitas Negeri Makassar (UNM) |
-| **Video Demo (Pertemuan 14)** | `[Tautan Video Demo 3 Menit]` |
+| **Video Demo (Pertemuan 14)** | `(https://youtu.be/l5C5aMKKR6Q)` |
 
 ---
 
